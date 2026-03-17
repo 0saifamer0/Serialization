@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="01_XMLSerialization/01_XMLSerialization.csproj" Id="e02b091a-4344-4c24-be31-a1fa59689ee5" />
+  <Project Path="02_JSONSerialization/02_JSONSerialization.csproj" Id="8afb7774-452b-41e4-b823-abf86f9a671b" />
+</Solution>
